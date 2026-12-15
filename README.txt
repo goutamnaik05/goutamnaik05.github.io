@@ -1,0 +1,1 @@
+Open index.html in a browser. To publish, upload the contents of this folder to a GitHub repository and enable Pages from the main branch / root. All assets are local. The public resume has the phone number redacted. Review all content and permissions before publishing. No hosting has been configured.
